@@ -1,0 +1,376 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-primary: "Inter", sans-serif;
+    --background: #FAFAFA;
+    --white: #FFFFFF;
+    --text: #141414;
+    --primary: #174578;
+    --secondary: #707070;
+    --border: #e0e0e0;
+
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--background);
+    color: var(--text);
+
+}
+
+input,
+button {
+    font-family: inherit;
+}
+
+.wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    padding: 24px 20px;
+    border-bottom: 1px solid var(--border);
+
+}
+
+header span {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: var(--text);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex: 1;
+}
+
+.column-left,
+.column-right {
+    flex: 1;
+    min-width: 0;
+
+}
+
+.column-left img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+.column-left h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--text);
+    margin-top: 16px;
+
+}
+
+.column-left p {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--secondary);
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+.column-right {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+}
+
+.login-painel {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 32px;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.brand span:first-child {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 7px;
+    color: var(--text);
+}
+
+.brand span:last-child {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--secondary);
+    letter-spacing: 5px;
+}
+
+.login-painel h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+
+.login-painel p {
+    font-size: 14px;
+    color: var(--secondary);
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.login-painel form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+}
+
+.login-painel label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+}
+
+.login-painel input[type=email],
+.login-painel input[type=password],
+.login-painel input[type=text] {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background-color: var(--background);
+    font-size: 14px;
+    color: var(--text);
+}
+
+.login-painel input:focus {
+    border-color: var(--primary);
+    outline: 1px solid var(--primary);
+    outline-offset: 2px;
+}
+
+.login-painel input::placeholder {
+    color: var(--secondary);
+    font-size: 13px;
+}
+
+.login-painel button {
+    width: 100%;
+    height: 44px;
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.login-painel button:hover {
+    background-color: #10365D;
+}
+
+.cadastro {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.cadastro p {
+    font-size: 14px;
+    color: var(--secondary);
+}
+
+.cadastro a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary);
+    text-decoration: none;
+
+}
+
+.cadastro a:hover {
+    text-decoration: underline;
+}
+
+.column-right>a {
+    font-size: 14px;
+    color: var(--secondary);
+    text-decoration: none;
+}
+
+.column-right>a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+footer {
+    padding: 24px 20px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+
+}
+
+footer nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    flex-wrap: wrap;
+
+}
+
+footer nav a {
+    font-size: 13px;
+    color: var(--secondary);
+    text-decoration: none;
+
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+    color: var(--primary)
+}
+
+footer p {
+    font-size: 12px;
+    color: var(--secondary);
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+.signup-container {
+    max-width: 460px;
+    justify-content: center;
+}
+
+.signup-container form p {
+    text-align: center;
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding: 24px 20px;
+    }
+
+    .column-left,
+    .column-right {
+        width: 100%;
+        max-width: 450px;
+        flex: none;
+    }
+
+    .column-left img {
+        aspect-ratio: 16/9;
+        object-position: center 80%;
+    }
+
+    .column-left {
+        text-align: center;
+    }
+
+    .column-left h1 {
+        font-size: 22px;
+    }
+
+    .column-left p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .column-left {
+        display: none
+    }
+
+    .container {
+        padding: 24px 16px;
+        justify-content: center;
+    }
+
+    .column-right {
+        max-width: 400px;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .login-painel {
+        padding: 24px 20px;
+    }
+
+    .brand {
+        margin-bottom: 20px;
+    }
+
+    .brand span:first-child {
+        font-size: 24px;
+    }
+
+    .login-painel input[type="email"],
+    .login-painel input[type="password"],
+    .login-painel input[type="text"] {
+        font-size: 16px;
+    }
+
+    header {
+        padding: 20px 12px;
+    }
+
+    header span {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    footer {
+        padding: 20px 12px;
+
+    }
+
+    footer nav ul {
+        gap: 12px
+    }
+
+
+
+
+
+
+
+
+}
